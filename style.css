@@ -1,0 +1,9 @@
+body{margin:0;background:#1F3BFF;color:#fff;font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 24px}
+h1{font-size:44px;line-height:1.1;margin:0 0 16px}
+h1 span{background:#FFE14D;color:#111;padding:0 8px;border:3px solid #111;border-radius:8px}
+h2{font-size:24px;margin-top:32px}
+a{color:#FFE14D}
+.carte{background:#fff;color:#111;border:3px solid #111;border-radius:16px;padding:20px 24px;margin-top:24px}
+.carte a{color:#1F3BFF}
+footer{margin-top:40px;font-size:15px;opacity:.85}
